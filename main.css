@@ -1,0 +1,72 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing:border-box
+}
+body{
+    background-color: rgb(54, 54, 54);
+}
+main .container-mae{
+    display:flex;
+    justify-content: center;
+    margin: 100px;
+}
+main .container-mae .bloco-calculadora{
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0px 8px 6px rgb(0, 0, 0);
+
+}
+main .container-mae .bloco-calculadora .tela-calculadora{
+    width:100%;
+    height: 60px;
+    margin-bottom: 20px;
+}
+main .container-mae .bloco-numeros #seleção-de-divisor{
+    border-bottom: 3px solid black;
+    border-width:100% ;
+}
+main .container-mae .bloco-calculadora .tela-calculadora #input-tela{
+    text-align: end;
+    font-size: 30px;
+    height: 100%;
+    width: 100%;
+    border-radius: 10px;
+    border: 2px  solid #312c2cad ;
+}
+main .container-mae .bloco-calculadora .bloco-numeros{
+    display: grid;
+    grid-template-columns: repeat(5 , 4fr);
+    gap: 3px;
+    margin-top: 10px;
+}
+main .container-mae .bloco-calculadora .bloco-numeros button{
+    padding: 10px;
+    border-radius: 30px;
+    width: 70px;
+    height: 60px;
+    border: 2px solid rgba(128, 128, 128, 0.39);
+}
+main .container-mae .bloco-calculadora .bloco-numeros button:hover{
+    background-color: #ffffff;
+    color: black;
+    transform: translateY(-5px);
+    transition: 0.3s ease-in-out;
+    box-shadow: 0px 4px 6px black;
+    z-index: 1;
+} 
+main .container-mae .bloco-calculadora .bloco-numeros button .botao-divisao{
+    font-size: 34px;
+}
+main .container-mae .bloco-numeros .somar{
+    background-color: rgba(0, 0, 0, 0.815);
+    color: #fff;
+}
+.excluir img{
+    width: 20px;
+    height: 20px;
+}
+.input-tela{
+    color: black;
+}
